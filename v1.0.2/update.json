@@ -4,7 +4,7 @@
   "releaseNotes": "正式包：无调试日志台，仅自动化测试",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/chenhuajun774-tech/tongzhi-releases/releases/download/v1.0.2/TongzhiAssistant-v1.0.2.exe",
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.2/TongzhiAssistant-v1.0.2.exe",
       "sha256": "6d24f6733cc9489a3e496195c917ccec2a1b91ec867de5d05af3524adc85b883",
       "size": 179870208
     }
