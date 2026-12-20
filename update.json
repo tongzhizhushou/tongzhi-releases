@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.5",
-  "releaseDate": "2026-12-20T13:06:57Z",
-  "releaseNotes": "退款状态中文展示；概览/账单刷新积分；官网入口修正。",
+  "version": "v1.0.6",
+  "releaseDate": "2026-12-20T13:25:05Z",
+  "releaseNotes": "热更新跟随系统代理与镜像回退；更新弹窗增加官网下载入口。",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.5/tongzhizhushou-v1.0.5.exe",
-      "sha256": "0f75a1b3ed3ee6aca268b21b5141662abde2f36d752497a80876abda770720f0",
-      "size": 179871232
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.6/tongzhizhushou-v1.0.6.exe",
+      "sha256": "b6ec6efe93b407fb76095fcc2e47de73632c08ea9bbfce7674a50524f9e14616",
+      "size": 180048384
     }
   }
 }
