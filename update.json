@@ -1,11 +1,11 @@
 {
-  "version": "v1.0.3",
-  "releaseDate": "2026-12-20T07:47:25Z",
-  "releaseNotes": "账单订单状态支持已报废提示；正式包",
+  "version": "v1.0.4",
+  "releaseDate": "2026-12-20T11:00:31Z",
+  "releaseNotes": "登录页通智官网改为正式域名 www.tongzhizhushou.online",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.3/tongzhizhushou-v1.0.3.exe",
-      "sha256": "2193618abad3882465a362f1f32dd4099946004b1567f68482b4deaabb183d67",
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.4/tongzhizhushou-v1.0.4.exe",
+      "sha256": "e9e618cf574bc66cdec86a335f982639c83f2e3d5a22f6faabbd03f6e1dfef8a",
       "size": 179870208
     }
   }

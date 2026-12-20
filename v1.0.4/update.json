@@ -1,0 +1,12 @@
+{
+  "version": "v1.0.4",
+  "releaseDate": "2026-12-20T11:00:31Z",
+  "releaseNotes": "登录页通智官网改为正式域名 www.tongzhizhushou.online",
+  "platforms": {
+    "windows-amd64": {
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.4/tongzhizhushou-v1.0.4.exe",
+      "sha256": "e9e618cf574bc66cdec86a335f982639c83f2e3d5a22f6faabbd03f6e1dfef8a",
+      "size": 179870208
+    }
+  }
+}
