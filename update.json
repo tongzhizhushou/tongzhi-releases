@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.7",
-  "releaseDate": "2026-12-21T13:39:18Z",
-  "releaseNotes": "activate renew trial welcome bonus LAN black screen fix",
+  "version": "v1.0.8",
+  "releaseDate": "2026-12-21T14:58:16Z",
+  "releaseNotes": "热更新：下载完成可点重启安装；未重启则下次启动自动替换。修复 Badger 锁与 PetHost 残留。",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.7/tongzhizhushou-v1.0.7.exe",
-      "sha256": "aad0ecceec065bd9ae34e80e8e986599a5f5c3c7511a941480c6d5b731a83247",
-      "size": 180052992
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.8/tongzhizhushou-v1.0.8.exe",
+      "sha256": "13b2041885f566dad1dff1b941834814129652254174740efd0f90ee8a2cf968",
+      "size": 180061696
     }
   }
 }
