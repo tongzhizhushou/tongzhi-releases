@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.6",
-  "releaseDate": "2026-12-20T13:25:05Z",
-  "releaseNotes": "热更新跟随系统代理与镜像回退；更新弹窗增加官网下载入口。",
+  "version": "v1.0.7",
+  "releaseDate": "2026-12-21T13:39:18Z",
+  "releaseNotes": "activate renew trial welcome bonus LAN black screen fix",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.6/tongzhizhushou-v1.0.6.exe",
-      "sha256": "b6ec6efe93b407fb76095fcc2e47de73632c08ea9bbfce7674a50524f9e14616",
-      "size": 180048384
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.7/tongzhizhushou-v1.0.7.exe",
+      "sha256": "aad0ecceec065bd9ae34e80e8e986599a5f5c3c7511a941480c6d5b731a83247",
+      "size": 180052992
     }
   }
 }
