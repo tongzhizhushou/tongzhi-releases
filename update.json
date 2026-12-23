@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.8",
-  "releaseDate": "2026-12-21T14:58:16Z",
-  "releaseNotes": "热更新：下载完成可点重启安装；未重启则下次启动自动替换。修复 Badger 锁与 PetHost 残留。",
+  "version": "v1.0.9",
+  "releaseDate": "2026-12-23T14:33:15Z",
+  "releaseNotes": "云模型折扣角标与列表热刷新；Agent 批次意图展示优化。",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.8/tongzhizhushou-v1.0.8.exe",
-      "sha256": "13b2041885f566dad1dff1b941834814129652254174740efd0f90ee8a2cf968",
-      "size": 180061696
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.9/tongzhizhushou-v1.0.9.exe",
+      "sha256": "6bb52dcd9bde0b2f4596f88c1bea41d3649f3208f92eafe82ad5f3589e92537b",
+      "size": 180102144
     }
   }
 }
