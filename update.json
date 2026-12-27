@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.10",
-  "releaseDate": "2026-12-25T15:30:24Z",
-  "releaseNotes": "新增本机模型代理：Claude/Codex/OpenAI 三协议透传，按积分调用通智云；支持 Key 管理与快速写入 CLI 配置。",
+  "version": "v1.0.11",
+  "releaseDate": "2026-12-27T06:09:41Z",
+  "releaseNotes": "## v1.0.11\n\n- 我的工具卡片展示月价（服务端价表权威）\n- 云模型门槛角标与输入/输出模态展示",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.10/tongzhizhushou-v1.0.10.exe",
-      "sha256": "1c078cd10626368f20c07b4971671d6ade2580b1cdda56fcac2270938ac5f33d",
-      "size": 180195328
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.11/tongzhizhushou-v1.0.11.exe",
+      "sha256": "f086a40a3fca3995c6b269f77c674060deadaeb88cf2599f7e556573bb574608",
+      "size": 180205056
     }
   }
 }
