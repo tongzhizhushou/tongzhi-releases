@@ -1,0 +1,12 @@
+{
+  "version": "v1.0.12",
+  "releaseDate": "2026-12-27T06:48:18Z",
+  "releaseNotes": "安装时授予安装目录写权限，热更新换包等待 Badger 锁释放，修复 Program Files 下无法就地更新",
+  "platforms": {
+    "windows-amd64": {
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.12/tongzhizhushou-v1.0.12.exe",
+      "sha256": "f0695f693fbc8ef0a4cb250a7f14f9ff9f290215ef6864d30ec8c6d40e3f08fa",
+      "size": 180216320
+    }
+  }
+}

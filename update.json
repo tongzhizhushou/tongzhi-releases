@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.11",
-  "releaseDate": "2026-12-27T06:09:41Z",
-  "releaseNotes": "## v1.0.11\n\n- 我的工具卡片展示月价（服务端价表权威）\n- 云模型门槛角标与输入/输出模态展示",
+  "version": "v1.0.12",
+  "releaseDate": "2026-12-27T06:48:18Z",
+  "releaseNotes": "安装时授予安装目录写权限，热更新换包等待 Badger 锁释放，修复 Program Files 下无法就地更新",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.11/tongzhizhushou-v1.0.11.exe",
-      "sha256": "f086a40a3fca3995c6b269f77c674060deadaeb88cf2599f7e556573bb574608",
-      "size": 180205056
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.12/tongzhizhushou-v1.0.12.exe",
+      "sha256": "f0695f693fbc8ef0a4cb250a7f14f9ff9f290215ef6864d30ec8c6d40e3f08fa",
+      "size": 180216320
     }
   }
 }
