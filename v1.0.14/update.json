@@ -1,0 +1,12 @@
+{
+  "version": "v1.0.14",
+  "releaseDate": "2026-12-27T15:51:39Z",
+  "releaseNotes": "MCP 来源链接核对、沉浸阅读、上下文密度优化",
+  "platforms": {
+    "windows-amd64": {
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.14/tongzhizhushou-v1.0.14.exe",
+      "sha256": "d69f9042b08d465900abb350afadedc84ae0802c1ffece27a623432d0c548fe9",
+      "size": 180312576
+    }
+  }
+}

@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.13",
-  "releaseDate": "2026-12-27T14:44:09Z",
-  "releaseNotes": "完善 MCP Agent 工具展示：组头投影、详情 Markdown/换行对齐、全屏阅读；侧栏新对话置顶与标题滚动",
+  "version": "v1.0.14",
+  "releaseDate": "2026-12-27T15:51:39Z",
+  "releaseNotes": "MCP 来源链接核对、沉浸阅读、上下文密度优化",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.13/tongzhizhushou-v1.0.13.exe",
-      "sha256": "8b77629290ac4df9b9c51729ce2f1f4728b32dcc6ee868b63d842d1c72a8a6fb",
-      "size": 180297216
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.14/tongzhizhushou-v1.0.14.exe",
+      "sha256": "d69f9042b08d465900abb350afadedc84ae0802c1ffece27a623432d0c548fe9",
+      "size": 180312576
     }
   }
 }
