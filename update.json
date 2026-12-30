@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.14",
-  "releaseDate": "2026-12-27T15:51:39Z",
-  "releaseNotes": "MCP 来源链接核对、沉浸阅读、上下文密度优化",
+  "version": "v1.0.15",
+  "releaseDate": "2026-12-30T15:54:51Z",
+  "releaseNotes": "统一主题滚动条；模型配置分组色/表格滚动；Claude/Codex 快速配置对非文本模型弹窗确认",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.14/tongzhizhushou-v1.0.14.exe",
-      "sha256": "d69f9042b08d465900abb350afadedc84ae0802c1ffece27a623432d0c548fe9",
-      "size": 180312576
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.15/tongzhizhushou-v1.0.15.exe",
+      "sha256": "9b5e456fbfaec4b98e3944967769800f02c4cbb7e1fb54f1b70d9eb6994a4182",
+      "size": 180403712
     }
   }
 }
