@@ -1,0 +1,12 @@
+{
+  "version": "v1.0.16",
+  "releaseDate": "2026-12-31T09:59:26Z",
+  "releaseNotes": "账单订单卡统一与渠道/状态图标；退款展示与历史汇总文案修正",
+  "platforms": {
+    "windows-amd64": {
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.16/tongzhizhushou-v1.0.16.exe",
+      "sha256": "99cad63cd90960252d093bb8fa08b418e54e2d633e2f993134be3ebde057e223",
+      "size": 180589568
+    }
+  }
+}

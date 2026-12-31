@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.15",
-  "releaseDate": "2026-12-30T15:54:51Z",
-  "releaseNotes": "统一主题滚动条；模型配置分组色/表格滚动；Claude/Codex 快速配置对非文本模型弹窗确认",
+  "version": "v1.0.16",
+  "releaseDate": "2026-12-31T09:59:26Z",
+  "releaseNotes": "账单订单卡统一与渠道/状态图标；退款展示与历史汇总文案修正",
   "platforms": {
     "windows-amd64": {
-      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.15/tongzhizhushou-v1.0.15.exe",
-      "sha256": "9b5e456fbfaec4b98e3944967769800f02c4cbb7e1fb54f1b70d9eb6994a4182",
-      "size": 180403712
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.16/tongzhizhushou-v1.0.16.exe",
+      "sha256": "99cad63cd90960252d093bb8fa08b418e54e2d633e2f993134be3ebde057e223",
+      "size": 180589568
     }
   }
 }
