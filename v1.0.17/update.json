@@ -1,0 +1,12 @@
+{
+  "version": "v1.0.17",
+  "releaseDate": "2027-01-01T14:44:54Z",
+  "releaseNotes": "搜索结果友好展示与 web_fetch 加固；账单早期对话合计文案修正",
+  "platforms": {
+    "windows-amd64": {
+      "url": "https://github.com/tongzhizhushou/tongzhi-releases/releases/download/v1.0.17/tongzhizhushou-v1.0.17.exe",
+      "sha256": "cdea2be0cff1f397c86a52e9d465613251979c502ef510490aaa84c52de9837d",
+      "size": 180702720
+    }
+  }
+}
